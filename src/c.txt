@@ -1,0 +1,36 @@
+ let resproducts =reslist.map((data) => {
+      return(
+         <div className='resitme'>
+      
+        <img className="i1"src={data.img}></img>
+        <h3>{data.name}</h3>
+        <h3>{data.price}</h3>
+        <h4>{data.discrip}</h4>
+        <button>ADD</button>
+    
+      
+      </div>
+      )
+
+        display: flex;
+   flex-wrap: wrap;
+   justify-content: space-between;
+   margin-top: 50px;
+
+
+
+
+   resmenuinfo?.data?.cards[4]?.groupedCard?.cardGroupMap?.REGULAR?.cards[2]?.card?.card?.itemCards[0]?.card?.info?.name
+
+    const{name,cuisines,avgRating} = resmenudata?.data?.cards[2]?.card?.card?.info;
+
+   const{itemCards} = resmenudata?.data?.cards[4]?.groupedCard?.cardGroupMap?.REGULAR?.cards[2]?.card?.card;
+
+    <h1>{itemCards[0].card.info.name}</h1>
+
+     {resmenuinfo.map((resmenudata)=>(
+        <Resmenucard resmenucarddata={resmenudata}/>))}
+
+          setresmenuinfo(json?.data?.cards[2]?.card?.card?.info)
+        setresmenuinfo2(json?.data?.cards[4]?.groupedCard?.cardGroupMap?.REGULAR?.cards[2]?.card?.card?.itemCards[0]?.card?.info)
+    }
